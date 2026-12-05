@@ -1,38 +1,34 @@
-# Hello there, I'm Romain, a FullStack Web developer 👋
-I'm pretty basic in everything because of my education but I focus on PHP (Laravel, CakePHP, Symfony) and Javascript (NodeJS, VueJS).
+# Hi, I'm Romain 👋
 
-### 💼 Where I am currently working at/as
-[H&A Renting: Fullstack Web Developer](https://halocation.fr/)
+Full-stack web developer based in Bordeaux, France.
+PHP (Laravel, Symfony) and Vue.js day to day, with Java / Spring roots from my first job.
 
-<details>
- <summary>Additional facts</summary>
-    <br>
-- 🔭 Long term, vague goal: sharpening my Web developer skills  <br>
-- 🌱 I’m currently learning Web Python <br>
-- 💭 I'd like to learn Ts <br>
-- 🤔 I am an [aspiring t-shaped developer](https://letslearnabout.net/blog/what-it-is-a-t-shaped-developer-and-why-you-should-be-one/)<br>
-  
-  ![](https://komarev.com/ghpvc/?username=spoogetti&label=Invaderz) <br>
+Since 2017 I've worked in an IT services company, a web agency, a SaaS start-up, an e-commerce company and an in-house team, first as a work-study student, then full time. I like picking up existing codebases, from a 20-year-old PHP monolith to an e-learning platform, and making them work for the people who use them.
 
- <!--
-  ### 📉 My stats (please ignore, most of my projects are private 😥)
-[![Romain's github stats](https://github-readme-stats.vercel.app/api?username=spoogetti)](https://github.com/anuraghazra/github-readme-stats)
-  
+🔎 **Open to new opportunities in Bordeaux** (full-stack PHP or Java).
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=spoogetti)](https://github.com/anuraghazra/github-readme-stats)
-### 🌎 My "completed" projects
-- [My __simple__ blog](https://blog.spageti.dev/) ### broken by design
-- [Sample VueJs app (heroku may take some time to start)](https://spoogetti.github.io/movies-front-dawin/#/)
-- [Sample ThreeJS app with physics (really badly optimized)](https://spoogetti.github.io)
-- [Sample React native app (heroku may take some time to start)](https://mmc-react.vercel.app/)
-- [Sample PhaserJS app (unfinished group project)](https://spoogetti.github.io/informatique_debranchee/)
-- Sample Angular app -> may upload someday ¯\\\_(ツ)\_/¯  
-P.S. : all the projects are private but you may ask me for an access to the projects you have interests in
--->
-</details>
+## Currently learning
 
-### 📫 How to reach me:
-  - <a href="mailto:romain.roubaix+github@halocation.fr" alt="Contact me">r.roubaix@ha.group</a> <br>
-  - <a href="https://www.linkedin.com/in/romain-roubaix/" alt="Linkedin">Linkedin</a>
+- Symfony 7, REST API design, automated testing (PHPUnit) and CI
+- Vue 3 and the Composition API
+- AI-assisted development with Claude
 
+## Selected projects
 
+| Project | What it shows |
+|---|---|
+| [ReConnect](https://spoogetti.github.io/informatique_debranchee/) ([code](https://github.com/spoogetti/informatique_debranchee)) | Mobile-first educational game built with PhaserJS by a team of three, deployed on GitHub Pages |
+| [3D scenes with Three.js](https://spoogetti.github.io) ([code](https://github.com/spoogetti/spoogetti.github.io)) | Platform game with a physics engine (Physijs, ammo.js), FBX models, tweens and a debug mode |
+| [Petri dish simulation](https://github.com/ME-JAD/projet-python-les-roms) | Python, design patterns (builders, registries, pluggable behaviors), MongoDB, pytest and GitHub Actions |
+| [Fractal explorer](https://github.com/spoogetti/projetFractalesS3-Java) | Java desktop app with an MVC structure |
+| [Pac-Man for Android](https://github.com/spoogetti/ProjetPacManS4-Android) | Native Android game in Java |
+| [Advent of Code 2020](https://github.com/spoogetti/adventOfCode2020) | Algorithm puzzles in JavaScript |
+
+## Tech
+
+PHP · Laravel · Symfony · JavaScript · Vue.js · SQL (MySQL, PostgreSQL) · Docker · Git · Java / Spring (basics) · Python (basics)
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/romain-roubaix/)
+- romain.roubaix@hotmail.fr
